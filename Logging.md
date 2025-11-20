@@ -24,7 +24,7 @@
 * During CI runs, logs are only written to the console, and no logs are streamed to Sumo Logic
 
 ## Recent CI Run Reflecting Lowest Granularity Level
-...
+https://github.com/CSCI-40500-Fall-2025/project-megatron/actions/runs/19525519292/job/55897538628
 
 ## Logging Statements
 * `INFO`: https://github.com/CSCI-40500-Fall-2025/project-megatron/blob/30feb777ae816707e3beaee2525e536829f04ab8/server/main.py#L111
