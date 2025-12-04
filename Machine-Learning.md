@@ -1,5 +1,3 @@
-Here is the project description formatted according to your requirements:
-
 ### **Description of the Learning Component**
 **How It Works:**
 The component utilizes Natural Language Processing (via the `compromise` library) to analyze English text input and extract specific parts of speech, such as nouns or verbs. It then leverages the Google Translate API to convert these selected words into the target language (currently Chinese/Mandarin). The application dynamically replaces the English words with their translated counterparts, creating a "mixed-language" text, and generates a side-by-side vocabulary reference list.
